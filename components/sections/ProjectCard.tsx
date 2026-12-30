@@ -7,7 +7,7 @@ import type {Project} from '@/lib/projects';
 
 type Labels = {featured: string; viewCase: string; stack: string; live: string; liveLabel: string};
 
-export function ProjectCard({project, labels}: {project: Project; labels: Labels}) {
+export function ProjectCard({project, labels, basePath = '/projects'}: {project: Project; labels: Labels; basePath?: string}) {
   return (
     <article
       data-testid="project-card"
@@ -42,7 +42,7 @@ export function ProjectCard({project, labels}: {project: Project; labels: Labels
           ))}
         </ul>
         <Link
-          href={`/projects/${project.slug}`}
+          href={`${basePath}/${project.slug}`}
           aria-label={`${labels.viewCase}: ${project.title}`}
           className={`${buttonClass('secondary')} mt-auto w-fit`}
         >
