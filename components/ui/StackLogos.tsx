@@ -2,7 +2,6 @@ import {
   siDocker,
   siFastapi,
   siFigma,
-  siJetpackcompose,
   siNextdotjs,
   siPostgresql,
   siReact,
@@ -24,7 +23,6 @@ const ICONS: Record<string, SimpleIcon> = {
   FastAPI: siFastapi,
   Docker: siDocker,
   SwiftUI: siSwift,
-  'Jetpack Compose': siJetpackcompose,
   Figma: siFigma,
 };
 
