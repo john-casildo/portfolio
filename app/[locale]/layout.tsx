@@ -6,14 +6,7 @@ import {hasLocale, NextIntlClientProvider} from 'next-intl';
 import {getTranslations, setRequestLocale} from 'next-intl/server';
 import {routing} from '@/i18n/routing';
 import {fontVariables} from '@/app/fonts';
-import {Header} from '@/components/ui/Header';
-import {Footer} from '@/components/ui/Footer';
-import {Ticker} from '@/components/zine/Ticker';
-import {EdgeGraffiti} from '@/components/zine/Graffiti';
-import {resumeUrl, site} from '@/lib/site';
-import {CvDialog} from '@/components/ui/CvDialog';
-import cvEn from '@/assets/cv/John_Casildo_CV_EN.jpg';
-import cvEs from '@/assets/cv/John_Casildo_CV_ES.jpg';
+import {site} from '@/lib/site';
 import '@/app/globals.css';
 
 type Props = {children: React.ReactNode; params: Promise<{locale: string}>};
@@ -40,7 +33,6 @@ export default async function LocaleLayout({children, params}: Props) {
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
   const tNav = await getTranslations('Nav');
-  const tSocial = await getTranslations('Social');
 
   return (
     <html lang={locale} className={fontVariables}>
@@ -52,19 +44,7 @@ export default async function LocaleLayout({children, params}: Props) {
           >
             {tNav('skip')}
           </a>
-          <Header />
-          <Ticker />
-          <main id="main" className="relative">
-            <EdgeGraffiti />
-            {children}
-          </main>
-          <Ticker />
-          <Footer />
-          <CvDialog
-            image={locale === 'es' ? cvEs : cvEn}
-            pdfHref={resumeUrl(locale)}
-            labels={{title: tSocial('cvTitle'), download: tSocial('download'), close: tSocial('close'), openTab: tSocial('openTab'), alt: tSocial('cvAlt')}}
-          />
+          {children}
         </NextIntlClientProvider>
         <Analytics />
         <SpeedInsights />

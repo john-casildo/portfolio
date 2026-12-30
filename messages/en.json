@@ -59,7 +59,7 @@
   "About": {
     "tag": "player one",
     "title": "About",
-    "bio": "I'm John, a developer who builds fast, good-looking websites and web apps — from the database to the last pixel. I've shipped native iOS and Android apps on Supabase and full-stack systems with FastAPI and PostgreSQL. I work in English and Spanish.",
+    "bio": "I'm John, a developer who builds fast, good-looking websites and web apps — from the database to the last pixel. I also build native iOS apps with SwiftUI and Supabase, and full-stack systems with FastAPI and PostgreSQL. I work in English and Spanish.",
     "stackTitle": "Tools I use",
     "github": "See my GitHub"
   },

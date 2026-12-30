@@ -23,7 +23,7 @@ for (const locale of ['en', 'es']) {
     await page.getByTestId('view-all-projects').click();
     await expect(page).toHaveURL(new RegExp(`/${locale}/projects$`));
     await expect(page.getByRole('heading', {level: 1})).toBeVisible();
-    await expect(page.getByTestId('project-card')).toHaveCount(4);
+    await expect(page.getByTestId('project-card')).toHaveCount(5);
     await expect(page.getByTestId('project-card').first()).toContainText('Presencia');
   });
 }
@@ -90,5 +90,5 @@ test('live badge only on projects with a live site, linking to it', async ({page
   const badges = page.getByTestId('live-badge');
   await expect(badges).toHaveCount(2);
   await expect(page.getByRole('link', {name: /MyNurseDex$/}).and(badges)).toHaveAttribute('href', 'https://mynursedex.vercel.app');
-  await expect(page.getByRole('link', {name: /Presencia$/}).and(badges)).toHaveAttribute('href', 'https://presenciaapp.vercel.app');
+  await expect(page.getByRole('link', {name: /Presencia$/}).and(badges)).toHaveAttribute('href', 'https://presenciame.com');
 });

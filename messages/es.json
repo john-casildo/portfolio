@@ -59,7 +59,7 @@
   "About": {
     "tag": "jugador uno",
     "title": "Sobre mí",
-    "bio": "Soy John, desarrollador que crea sitios y aplicaciones web rápidos y atractivos — desde la base de datos hasta el último píxel. He lanzado apps nativas de iOS y Android sobre Supabase y sistemas completos con FastAPI y PostgreSQL. Trabajo en español e inglés.",
+    "bio": "Soy John, desarrollador que crea sitios y aplicaciones web rápidos y atractivos — desde la base de datos hasta el último píxel. También creo apps nativas de iOS con SwiftUI y Supabase, y sistemas completos con FastAPI y PostgreSQL. Trabajo en español e inglés.",
     "stackTitle": "Herramientas que uso",
     "github": "Ver mi GitHub"
   },
